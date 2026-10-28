@@ -22,6 +22,7 @@ public:
             std::cout << "Name can't be empty" << std::endl;
             return;
         }
+        //exceptions
         m_name = n;
         std::cout << "Name set successfully" << std::endl;
     }

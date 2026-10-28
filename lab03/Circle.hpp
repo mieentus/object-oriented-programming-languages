@@ -13,7 +13,7 @@ public:
         setRadius(r);
     }
 
-    double getRadius() {
+    double getRadius() const {
         return *m_radius;
     }
 
@@ -25,7 +25,7 @@ public:
         *m_radius = r;
     }
 
-    double area() {
+    double area() const {
         return M_PI * (*m_radius) * (*m_radius);
     }
 
