@@ -8,7 +8,7 @@ private:
 public:
     Point center;
 
-    Circle(double r) {
+    Circle(double r, Point p): center(p) {
         m_radius = new double;
         setRadius(r);
     }
