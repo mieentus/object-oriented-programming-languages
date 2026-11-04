@@ -16,7 +16,7 @@ int main() {
     std::cout << "Initial sides: a = " << rect.get_a() << ", b = " << rect.get_b() << std::endl;
     std::cout << "Area: " << rect.area() << std::endl;
 
-    std::cout << "\nTesting validation:" << std::endl;
+    std::cout << "\nTesting validation" << std::endl;
     
     try {
         rect.set_a(-3.0); // should fail

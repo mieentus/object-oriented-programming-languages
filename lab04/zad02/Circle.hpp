@@ -7,7 +7,7 @@
 
 class Circle : public Figure {
 private:
-    double r = 0.0;
+    double m_r = 0.0;
 
 public:
     Circle(double new_r, Point p) : Figure(p) {
@@ -18,12 +18,12 @@ public:
         if(new_r <= 0) {
             throw std::invalid_argument("radius must be greater than 0");
         }
-        r = new_r;
+        m_r = new_r;
     } 
     double get_r() const {
-        return r;
+        return m_r;
     } 
     double area() const override {
-        return M_PI * r * r;
+        return M_PI * m_r * m_r;
     }
 };

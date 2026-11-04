@@ -4,7 +4,7 @@
 
 class Rectangle : public Figure {
 private:
-    double a = 0.0, b = 0.0;
+    double m_a = 0.0, m_b = 0.0;
 public:
     Rectangle(double new_a, double new_b, Point p) : Figure(p) {
         set_a(new_a);
@@ -14,26 +14,22 @@ public:
         if(new_a <= 0){
             throw std::invalid_argument("side must be greater than 0");
         }
-        a = new_a;
+        m_a = new_a;
     }
     void set_b(double new_b) {
         if(new_b <= 0){
             throw std::invalid_argument("side must be greater than 0");
         }
-        b = new_b;
+        m_b = new_b;
     }
     double get_a() const {
-        return a;
+        return m_a;
     }
     double get_b() const {
-        return b;
+        return m_b;
     }
     double area() const override {
-        if (a*b == 0) {
-            throw std::invalid_argument("side must be greater than 0");
-            std::cout << "Sides are undefined" << std::endl;
-        }
-        return a*b;
+        return m_a*m_b;
     }
 
     virtual ~Rectangle() {};
