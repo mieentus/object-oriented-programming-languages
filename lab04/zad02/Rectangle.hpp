@@ -35,4 +35,6 @@ public:
         }
         return a*b;
     }
+
+    virtual ~Rectangle() {};
 };

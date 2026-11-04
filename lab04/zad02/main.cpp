@@ -34,7 +34,7 @@ int main() {
         std::cout << "Error: " << e.what() << std::endl;
     }
     try {
-        rect.set_b(6.0);  // should succeedE
+        rect.set_b(6.0);  // should succeed
     } catch (const std::invalid_argument& e) {
         std::cout << "Error: " << e.what() << std::endl;
     }
@@ -62,7 +62,7 @@ int main() {
         std::cout << "Error: " << e.what() << std::endl;
     }
 
-    std::cout << "\nTesting polymorphism" << std::endl;
+    std::cout << "\nPolymorphism" << std::endl;
     std::vector<Figure*> v;
     v.push_back(&rect);
     v.push_back(&sq);
